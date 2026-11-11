@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🛡️ SecOpsDash
+# SecOpsDash
 
 ### Open-Source Security Operations Dashboard
 **Your SOC Command Center - Beautiful, Fast, and Free**
@@ -8,7 +8,7 @@
 [![GitHub stars](https://img.shields.io/github/stars/SiteQ8/secopsdash?style=social)](https://github.com/SiteQ8/secopsdash)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Made with Love](https://img.shields.io/badge/Made%20with-❤️-red.svg)](https://github.com/SiteQ8)
+[![Made with Love](https://img.shields.io/badge/Made%20with- -red.svg)](https://github.com/SiteQ8)
 
 [🚀 Live Demo](siteq8.github.io/secopsdash/)
 
@@ -16,7 +16,7 @@
 
 ---
 
-## 🎯 What is SecOpsDash?
+## What is SecOpsDash?
 
 **SecOpsDash** is a modern and **free** security operations dashboard designed for SOC analysts, security professionals, and cybersecurity teams. Think of it as "Grafana for Security Teams" but simpler, more focused, and with a stunning UI that doesn't make your eyes bleed.
 
@@ -31,30 +31,30 @@
 
 ---
 
-## ✨ Key Features
+## Key Features
 
-### 📊 **Multiple Dashboards**
+### **Multiple Dashboards**
 - **Executive Dashboard** - High-level security posture and KPIs
 - **Threat Intelligence** - Real-time threat feeds and IOC tracking
 - **Vulnerability Management** - CVE tracking and patch management
 - **Compliance Center** - CBK, PCI DSS, CIS Controls, ISO 27001
 - **Incident Response** - Active incidents and team performance
 
-### 🎨 **Stunning UI/UX**
-- 🌙 **Dark Mode by Default** (security people love dark mode)
-- 🌈 **Multiple Themes** - Dark, Light, Cyberpunk, Matrix
-- ✨ **Smooth Animations** - Framer Motion powered transitions
-- 📱 **Fully Responsive** - Desktop, tablet, and mobile optimized
-- 🎭 **Glassmorphism Design** - Modern blur effects and gradients
+### **Stunning UI/UX**
+- **Dark Mode by Default** (security people love dark mode)
+- **Multiple Themes** - Dark, Light, Cyberpunk, Matrix
+- **Smooth Animations** - Framer Motion powered transitions
+- **Fully Responsive** - Desktop, tablet, and mobile optimized
+- **Glassmorphism Design** - Modern blur effects and gradients
 
-### ⚡ **Real-Time Features**
-- 🚨 Live alerts feed with severity-based coloring
-- 📈 Animated metrics and counters
-- 🌐 Interactive threat map
-- 🔔 Real-time notifications
-- ⏱️ Auto-refresh capabilities
+### **Real-Time Features**
+- Live alerts feed with severity-based coloring
+- Animated metrics and counters
+- Interactive threat map
+- Real-time notifications
+- Auto-refresh capabilities
 
-### 🔌 **Extensibility**
+### **Extensibility**
 - Plugin system for custom widgets
 - Theme customization
 - API integration ready
@@ -63,7 +63,7 @@
 
 ---
 
-## 📸 Screenshots
+## Screenshots
 
 <div align="center">
 
@@ -83,7 +83,7 @@
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Option 1: Run Locally (Recommended for Development)
 
@@ -123,7 +123,7 @@ docker-compose up
 
 ---
 
-## 🎨 Themes
+## Themes
 
 SecOpsDash comes with multiple built-in themes. Switch between them using the theme toggle in the header.
 
@@ -136,7 +136,7 @@ SecOpsDash comes with multiple built-in themes. Switch between them using the th
 
 ---
 
-## 📊 Demo Data
+## Demo Data
 
 SecOpsDash includes **realistic demo data** that tells a coherent security story:
 
@@ -151,29 +151,29 @@ All demo data is stored in `public/demo-data/` as JSON files and can be easily c
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 Built with modern web technologies:
 
-- ⚛️ **React 18** + **TypeScript** - Type-safe component development
-- 🎨 **Tailwind CSS** - Utility-first styling
-- 📊 **Recharts** - Beautiful, responsive charts
-- ✨ **Framer Motion** - Smooth animations
-- 🚦 **React Router** - Client-side routing
-- 🌐 **Vite** - Lightning-fast build tool
+- **React 18** + **TypeScript** - Type-safe component development
+- **Tailwind CSS** - Utility-first styling
+- **Recharts** - Beautiful, responsive charts
+- **Framer Motion** - Smooth animations
+- **React Router** - Client-side routing
+- **Vite** - Lightning-fast build tool
 
 ---
 
-## 🌍 Internationalization
+## Internationalization
 
 SecOpsDash supports multiple languages:
 
-- 🇬🇧 English (default)
-- 🇰🇼 Arabic (العربية) **--Coming Soon--**
+- English (default)
+- Arabic (العربية) **--Coming Soon--**
 
 ---
 
-## 📖 Documentation
+## Documentation
 
 - [Getting Started](docs/getting-started.md)
 - [Configuration Guide](docs/configuration.md)
@@ -184,7 +184,7 @@ SecOpsDash supports multiple languages:
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 We love contributions! SecOpsDash is built by the community, for the community.
 
@@ -204,7 +204,7 @@ Looking for a place to start? Check out our [good first issues](https://github.c
 
 ---
 
-## 🗺️ Roadmap
+## Roadmap
 
 ### v1.0 (Current)
 - [x] Executive Dashboard
@@ -232,24 +232,23 @@ See full [ROADMAP.md](ROADMAP.md) for details.
 
 ---
 
-## 💰 Sponsorship
+## Sponsorship
 
 SecOpsDash is **100% free and open source**. If you find it useful, consider:
 
-- ⭐ **Starring this repository** (it really helps!)
-- 💬 **Spreading the word** on social media
-- 🐛 **Reporting bugs** and suggesting features
-- 💝 **Sponsoring the project** on [GitHub Sponsors](https://github.com/sponsors/SiteQ8)
+- **Spreading the word** on social media
+- **Reporting bugs** and suggesting features
+- **Sponsoring the project** on [GitHub Sponsors](https://github.com/sponsors/SiteQ8)
 
 All sponsorship funds go toward:
-- 🛠️ Development and maintenance
-- 📚 Documentation and tutorials
-- 🔒 Security audits
-- 🌐 Hosting and infrastructure
+- Development and maintenance
+- Documentation and tutorials
+- Security audits
+- Hosting and infrastructure
 
 ---
 
-## 📜 License
+## License
 
 SecOpsDash is **MIT licensed**. You are free to use, modify, and distribute this project for any purpose, including commercial use.
 
@@ -269,9 +268,8 @@ See [LICENSE](LICENSE) for the full text.
 
 ---
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
-Built with ❤️ by security professionals, for security professionals.
 
 Special thanks to:
 - The amazing open-source community
@@ -280,30 +278,12 @@ Special thanks to:
 
 ---
 
-## 🔗 Links
+## Links
 
-- 🌐 **Website:** [secopsdash.3li.info](https://secopsdash.3li.info)
-- 📧 **Email:** site@hotmail.com
-- 🌍 **Author:** [Ali AlEnezi](https://3li.info) | [LinkedIn](https://www.linkedin.com/in/alenizi/)
-
----
-
-## ⭐ Star History
-
-[![Star History Chart](https://api.star-history.com/svg?repos=SiteQ8/secopsdash&type=Date)](https://star-history.com/#SiteQ8/secopsdash&Date)
+- **Website:** [secopsdash.3li.info](https://secopsdash.3li.info)
+- **Email:** site@hotmail.com
+- **Author:** [Ali AlEnezi](https://3li.info) | [LinkedIn](https://www.linkedin.com/in/alenizi/)
 
 ---
 
 <div align="center">
-
-### Show Your Support
-
-If SecOpsDash helps you in your security operations, please consider:
-
-⭐ **Starring this repository**  
-🐦 **Sharing on social media**  
-💝 **Becoming a sponsor**
-
-**Made with ❤️ in Kuwait 🇰🇼**
-
-</div>
