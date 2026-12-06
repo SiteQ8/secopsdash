@@ -102,7 +102,6 @@ Write blog posts, create videos, or speak about SecOpsDash.
 ## Special Thanks
 
 ### Organizations
-- National Bank of Kuwait - For supporting open source
 - Kuwait Cybersecurity Community
 - SANS Institute
 

@@ -138,6 +138,10 @@ SecOpsDash comes with multiple built-in themes. Switch between them using the th
 
 ## Demo Data
 
+Demo data: the results shown here are hardcoded samples that only show how the tool works. Every brand, domain and organisation in them is fictional.
+
+بيانات تجريبية: النتائج المعروضة هنا عينات ثابتة مضمّنة في الشيفرة لتوضيح طريقة عمل الأداة فقط، وكل العلامات التجارية والنطاقات والجهات الواردة فيها وهمية.
+
 SecOpsDash includes **realistic demo data** that tells a coherent security story:
 
 🎭 **The Scenario:**

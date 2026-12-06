@@ -2078,3 +2078,11 @@ select:focus {
 html {
     scroll-behavior: smooth;
 }
+.demo-note {
+    margin: 0 0 16px;
+    padding: 8px 12px;
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
