@@ -47,7 +47,7 @@ With alerts from your own closed cases it makes a triage exercise for new analys
 
 SecOpsDash is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait who leads security architecture at one of the largest financial institutions in the country and chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.
 
-Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). The triage exercises of the book come from the alerts of this shift, which gains one whenever a new way of attacking shows up in the Gulf. It adds:
+Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). A new way of attacking that shows up in the Gulf becomes an alert in this shift, and then a triage exercise in the book. It adds:
 
 - 13 techniques from MITRE ATT&CK, each in an alert as it reaches the analyst (chapter 2, Threat Actors and Landmark Incidents)
 - Alerts to practice triage on, each with what to check first (chapter 19, Security Operations, Threat Intelligence and Incident Response)
@@ -69,7 +69,7 @@ The [About page](https://siteq8.github.io/secopsdash/about/) shows where each of
 
 تستخدم معلومات الأداة في تحديث كتابه [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/).
 
-تمارين الفرز في الكتاب من تنبيهات هذه النوبة، ويزيد فيها تنبيه كلما ظهر في الخليج العربي أسلوب هجوم جديد.
+إذا ظهر في الخليج العربي أسلوب هجوم جديد صار تنبيها في هذه النوبة، ثم تمرينا على الفرز في الكتاب.
 
 - 13 تقنية من MITRE ATT&CK، كل واحدة منها في تنبيه كما يصل إلى المحلل (الفصل 2، التهديدات والمهاجمون)
 - تنبيهات للتدرب على الفرز، ومع كل تنبيه ما يفحص أولا (الفصل 14، مراقبة الأمن والعمليات الأمنية)
