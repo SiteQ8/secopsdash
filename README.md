@@ -1,293 +1,87 @@
-<div align="center">
+<!-- logo -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/about/logo-dark.svg">
+    <img src="docs/about/logo.svg" height="84" alt="SecOpsDash">
+  </picture>
+</p>
+<!-- /logo -->
 
 # SecOpsDash
 
-### Open-Source Security Operations Dashboard
-**Your SOC Command Center - Beautiful, Fast, and Free**
+The screen of a shift in a security operations center. The alerts that wait come first, the most severe on top. Each one says what was seen and what to check first, and at the end of the shift the page writes the handover note.
 
-[![GitHub stars](https://img.shields.io/github/stars/SiteQ8/secopsdash?style=social)](https://github.com/SiteQ8/secopsdash)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Made with Love](https://img.shields.io/badge/Made%20with- -red.svg)](https://github.com/SiteQ8)
+[Open it](https://siteq8.github.io/secopsdash/)
 
-[🚀 Live Demo](siteq8.github.io/secopsdash/)
+![The alert queue with one alert chosen, what was seen and what to check first](docs/about/shot-en.webp)
 
-</div>
+It comes with a sample shift from a fictional company: 14 alerts, the week behind them and five vulnerabilities. It is not connected to a SIEM or to any other system.
 
----
+## What you can do in it
 
-## What is SecOpsDash?
+- **Queue.** Search, or show one level or one state. Take an alert, escalate it, close it or mark it as false, and write a note on it. The figures at the top count the alerts that wait, how long the oldest has waited and the usual wait before someone takes one.
+- **Handover.** One button turns the open alerts and your notes into a text for the next shift.
+- **This week.** Alerts by day and by kind, how long it took to notice an attack and to stop it, and the rules with the most false alerts.
+- **Vulnerabilities.** The open ones, with the next step for each.
 
-**SecOpsDash** is a modern and **free** security operations dashboard designed for SOC analysts, security professionals, and cybersecurity teams. Think of it as "Grafana for Security Teams" but simpler, more focused, and with a stunning UI that doesn't make your eyes bleed.
+The up and down arrows move through the queue. The page opens dark, and "Light" at the top switches it. What you do is kept in your browser, and "Start the shift again" clears it.
 
-### Why SecOpsDash?
+## Use it with your own alerts
 
-✅ **Beautiful by Design** - Dark mode, cyberpunk themes, and glassmorphism UI that security professionals actually want to use  
-✅ **Works Out of the Box** - Includes realistic demo data and attack scenarios  
-✅ **Mobile Responsive** - Monitor security on-the-go from any device  
-✅ **Blazing Fast** - Loads in under 2 seconds, real-time updates  
-✅ **Privacy First** - No telemetry, no data collection, fully open source  
-✅ **Easy to Customize** - Plugin architecture and theme system  
+1. Copy the `docs` folder.
+2. Replace what is in `docs/data.js`. The comment at its top explains the fields.
+3. Open `docs/index.html` in a browser. It needs no server and no installation.
 
----
+With alerts from your own closed cases it makes a triage exercise for new analysts.
 
-## Key Features
+## Limits
 
-### **Multiple Dashboards**
-- **Executive Dashboard** - High-level security posture and KPIs
-- **Threat Intelligence** - Real-time threat feeds and IOC tracking
-- **Vulnerability Management** - CVE tracking and patch management
-- **Compliance Center** - CBK, PCI DSS, CIS Controls, ISO 27001
-- **Incident Response** - Active incidents and team performance
+- It reads nothing from a SIEM, an EDR or any other source, and no new alert arrives by itself.
+- It is for one analyst in one browser. There are no users and nothing is shared.
+- The CVE numbers in the sample start with CVE-0000 and do not exist.
 
-### **Stunning UI/UX**
-- **Dark Mode by Default** (security people love dark mode)
-- **Multiple Themes** - Dark, Light, Cyberpunk, Matrix
-- **Smooth Animations** - Framer Motion powered transitions
-- **Fully Responsive** - Desktop, tablet, and mobile optimized
-- **Glassmorphism Design** - Modern blur effects and gradients
+<!-- about -->
+## The author and the book
 
-### **Real-Time Features**
-- Live alerts feed with severity-based coloring
-- Animated metrics and counters
-- Interactive threat map
-- Real-time notifications
-- Auto-refresh capabilities
+<a href="https://cyberingulf.3li.info/"><img src="docs/about/books-en.webp" width="360" align="right" alt="The two books standing side by side, the English textbook in front and the Arabic reference behind it"></a>
 
-### **Extensibility**
-- Plugin system for custom widgets
-- Theme customization
-- API integration ready
-- Export to PDF/CSV
-- Multi-language support (EN/AR)
+SecOpsDash is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait who leads security architecture at one of the largest financial institutions in the country and chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.
 
----
+Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). When a new way of attacking shows up in the Gulf, an alert about it is added to the shift here, and then it moves into the triage exercises of the book. It adds:
 
-## Screenshots
+- 13 techniques from MITRE ATT&CK, each in an alert as it reaches the analyst (chapter 2, Threat Actors and Landmark Incidents)
+- Alerts to practise triage on, each with what to check first (chapter 19, Security Operations, Threat Intelligence and Incident Response)
+- Two alerts about one computer that become one incident when they are read together (chapter 19, Security Operations, Threat Intelligence and Incident Response)
 
-<div align="center">
+The [About page](https://siteq8.github.io/secopsdash/about/) shows where each of these lands in the book.
 
-### Executive Dashboard (Dark Theme)
-![Executive Dashboard](public/screenshots/executive-dark.png)
+<br clear="both">
 
-### Threat Intelligence (Cyberpunk Theme)
-![Threat Intelligence](public/screenshots/threat-intel-cyberpunk.png)
+<div dir="rtl">
 
-### Vulnerability Management
-![Vulnerability Management](public/screenshots/vuln-management.png)
+## عن الأداة والكتاب
 
-### Mobile View
-<img src="public/screenshots/mobile.png" width="300" alt="Mobile View">
+<a href="https://gulfcyber.3li.info/"><img src="docs/about/books-ar.webp" width="360" align="left" alt="الكتابان واقفان جنبا إلى جنب، المرجع العربي في الأمام والكتاب الإنجليزي خلفه"></a>
+
+شاشة لنوبة العمل في مركز عمليات الأمن، فيها التنبيهات مرتبة بحسب خطورتها وما يفحص أولا في كل تنبيه، ثم مذكرة تسلم بها النوبة إلى التي بعدها.
+
+أعدها [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات يقود هندسة الأمن في إحدى كبرى المؤسسات المالية في الكويت، ويرأس لجانا لمخاطر الأمن السيبراني في القطاع المالي في الكويت والخليج العربي.
+
+تستخدم معلومات الأداة في تحديث كتابه [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/).
+
+حين يظهر في المنطقة أسلوب هجوم جديد يضاف تنبيه عنه إلى النوبة هنا، ثم ينقل إلى تمارين الفرز في الكتاب.
+
+- 13 تقنية من MITRE ATT&CK، كل واحدة منها في تنبيه كما يصل إلى المحلل (الفصل 2، التهديدات والمهاجمون)
+- تنبيهات يتدرب عليها القارئ على الفرز، ومع كل تنبيه ما يفحص أولا (الفصل 14، مراقبة الأمن والعمليات الأمنية)
+- تنبيهان على جهاز واحد يصيران حادثة واحدة إذا قرئا معا (الفصل 15، الاستجابة للحوادث والتحقيق الرقمي)
+
+في [صفحة عن الأداة](https://siteq8.github.io/secopsdash/about/ar/) موضع كل إضافة من فصول الكتاب.
+
+<br clear="both">
 
 </div>
-
----
-
-## Quick Start
-
-### Option 1: Run Locally (Recommended for Development)
-
-```bash
-# Clone the repository
-git clone https://github.com/SiteQ8/secopsdash.git
-cd secopsdash
-
-# Install dependencies
-npm install
-
-# Start development server
-npm run dev
-
-# Open http://localhost:5173
-```
-
-### Option 2: Deploy to GitHub Pages
-
-```bash
-# Build for production
-npm run build
-
-# Deploy to GitHub Pages
-npm run deploy
-```
-
-### Option 3: Run with Docker
-
-```bash
-# Pull and run the Docker image
-docker run -p 3000:80 siteq8/secopsdash:latest
-
-# Or use docker-compose
-docker-compose up
-```
-
----
-
-## Themes
-
-SecOpsDash comes with multiple built-in themes. Switch between them using the theme toggle in the header.
-
-| Theme | Description | Preview |
-|-------|-------------|---------|
-| **Dark** | Default slate theme | ![Dark](public/screenshots/theme-dark-thumb.png) |
-| **Light** | Clean white theme | ![Light](public/screenshots/theme-light-thumb.png) |
-| **Cyberpunk** | Neon pink/cyan theme | ![Cyberpunk](public/screenshots/theme-cyberpunk-thumb.png) |
-| **Matrix** | Green terminal theme | ![Matrix](public/screenshots/theme-matrix-thumb.png) |
-
----
-
-## Demo Data
-
-Demo data: the results shown here are hardcoded samples that only show how the tool works. Every brand, domain and organisation in them is fictional.
-
-بيانات تجريبية: النتائج المعروضة هنا عينات ثابتة مضمّنة في الشيفرة لتوضيح طريقة عمل الأداة فقط، وكل العلامات التجارية والنطاقات والجهات الواردة فيها وهمية.
-
-SecOpsDash includes **realistic demo data** that tells a coherent security story:
-
-🎭 **The Scenario:**
-- A ransomware attack is detected and being investigated
-- Multiple brute force attempts from a specific region
-- Vulnerability patching is in progress
-- Compliance scores are improving over time
-- SOC team is responding effectively with good MTTR/MTTD
-
-All demo data is stored in `public/demo-data/` as JSON files and can be easily customized.
-
----
-
-## Tech Stack
-
-Built with modern web technologies:
-
-- **React 18** + **TypeScript** - Type-safe component development
-- **Tailwind CSS** - Utility-first styling
-- **Recharts** - Beautiful, responsive charts
-- **Framer Motion** - Smooth animations
-- **React Router** - Client-side routing
-- **Vite** - Lightning-fast build tool
-
----
-
-## Internationalization
-
-SecOpsDash supports multiple languages:
-
-- English (default)
-- Arabic (العربية) **--Coming Soon--**
-
----
-
-## Documentation
-
-- [Getting Started](docs/getting-started.md)
-- [Configuration Guide](docs/configuration.md)
-- [Plugin Development](docs/plugins.md)
-- [Theme Customization](docs/themes.md)
-- [API Reference](docs/api-reference.md)
-- [Deployment Guide](docs/deployment.md)
-
----
-
-## Contributing
-
-We love contributions! SecOpsDash is built by the community, for the community.
-
-### How to Contribute
-
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-See [CONTRIBUTING.md](CONTRIBUTING.md) for detailed guidelines.
-
-### Good First Issues
-
-Looking for a place to start? Check out our [good first issues](https://github.com/SiteQ8/secopsdash/labels/good%20first%20issue).
-
----
-
-## Roadmap
-
-### v1.0 (Current)
-- [x] Executive Dashboard
-- [x] Threat Intelligence Dashboard
-- [x] Vulnerability Management
-- [x] Compliance Center
-- [x] Multiple themes
-- [x] Mobile responsive
-
-### v1.1 (Q1 2026)
-- [ ] SIEM integration (Splunk, ELK, Sentinel)
-- [ ] Real-time data feeds
-- [ ] Advanced plugin marketplace
-- [ ] Custom alerting rules
-- [ ] User authentication
-
-### v2.0 (Q2 2026)
-- [ ] Multi-tenant support
-- [ ] AI-powered threat detection
-- [ ] Advanced analytics
-- [ ] Mobile app (iOS/Android)
-- [ ] Dark web monitoring
-
-See full [ROADMAP.md](ROADMAP.md) for details.
-
----
-
-## Sponsorship
-
-SecOpsDash is **100% free and open source**. If you find it useful, consider:
-
-- **Spreading the word** on social media
-- **Reporting bugs** and suggesting features
-- **Sponsoring the project** on [GitHub Sponsors](https://github.com/sponsors/SiteQ8)
-
-All sponsorship funds go toward:
-- Development and maintenance
-- Documentation and tutorials
-- Security audits
-- Hosting and infrastructure
-
----
+<!-- /about -->
 
 ## License
 
-SecOpsDash is **MIT licensed**. You are free to use, modify, and distribute this project for any purpose, including commercial use.
-
-```
-MIT License
-
-Copyright (c) 2025 Ali AlEnezi (SiteQ8)
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software...
-```
-
-See [LICENSE](LICENSE) for the full text.
-
----
-
-## Acknowledgments
-
-
-Special thanks to:
-- The amazing open-source community
-- All our [contributors](https://github.com/SiteQ8/secopsdash/graphs/contributors)
-- Kuwait cybersecurity community
-
----
-
-## Links
-
-- **Website:** [secopsdash.3li.info](https://secopsdash.3li.info)
-- **Email:** site@hotmail.com
-- **Author:** [Ali AlEnezi](https://3li.info) | [LinkedIn](https://www.linkedin.com/in/alenizi/)
-
----
-
-<div align="center">
+MIT, see [LICENSE](LICENSE).
