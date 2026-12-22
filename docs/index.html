@@ -45,7 +45,10 @@
 <main class="wrap">
   <section id="view-queue">
     <div class="head">
-      <h1>Alert queue</h1>
+      <div>
+        <h1>Alert queue</h1>
+        <p class="say">The alerts of one SOC shift. Those that wait come first, the most severe on top. Choose one to see what to check, then take it, escalate it or close it.</p>
+      </div>
       <button type="button" class="btn" id="handover">Write the handover</button>
     </div>
     <dl class="figures" id="figures"></dl>
@@ -90,7 +93,7 @@
   <section id="view-vulnerabilities" hidden>
     <h1>Vulnerabilities</h1>
     <p class="say">The open ones that the shift should know about, the highest score first.</p>
-    <div class="panel scroll"><table><thead><tr><th scope="col">Vulnerability</th><th scope="col">Score</th><th scope="col">Systems</th><th scope="col">Open for</th><th scope="col">State</th><th scope="col">Next step</th></tr></thead><tbody id="v-rows"></tbody></table></div>
+    <div class="panel scroll"><table class="stack"><thead><tr><th scope="col">Vulnerability</th><th scope="col">Score</th><th scope="col">Systems</th><th scope="col">Open for</th><th scope="col">State</th><th scope="col">Next step</th></tr></thead><tbody id="v-rows"></tbody></table></div>
   </section>
 </main>
 
@@ -129,9 +132,9 @@
     <div aria-live="polite">
       <div class="sq-step" data-at="#figures" hidden><h2><span data-l="ar" lang="ar" dir="rtl">حال النوبة</span><span data-l="en" lang="en" dir="ltr">The state of the shift</span></h2><p><span data-l="ar" lang="ar" dir="rtl">عدد التنبيهات المنتظرة ومدة انتظار أقدمها، وتتغير الأرقام كلما تعاملت مع تنبيه.</span><span data-l="en" lang="en" dir="ltr">How many alerts are waiting and how long the oldest has waited. The figures change as you deal with each alert.</span></p></div>
       <div class="sq-step" data-at="#find" hidden><h2><span data-l="ar" lang="ar" dir="rtl">تصفية القائمة</span><span data-l="en" lang="en" dir="ltr">Narrow the list</span></h2><p><span data-l="ar" lang="ar" dir="rtl">ابحث بالعنوان أو النظام أو المصدر، أو اعرض درجة واحدة أو حالة واحدة.</span><span data-l="en" lang="en" dir="ltr">Search by title, system or source, or show one level or one state.</span></p></div>
-      <div class="sq-step" data-at="#list li:first-child" hidden><h2><span data-l="ar" lang="ar" dir="rtl">اختيار التنبيه</span><span data-l="en" lang="en" dir="ltr">Choose an alert</span></h2><p><span data-l="ar" lang="ar" dir="rtl">اختر تنبيها لتقرأ ما رصد وما يفحص أولا، ثم خذه أو صعده أو أغلقه.</span><span data-l="en" lang="en" dir="ltr">Choose one to read what was seen and what to check first, then take it, escalate it or close it.</span></p></div>
+      <div class="sq-step" data-at="#list li:first-child" hidden><h2><span data-l="ar" lang="ar" dir="rtl">اختيار التنبيه</span><span data-l="en" lang="en" dir="ltr">Choose an alert</span></h2><p><span data-l="ar" lang="ar" dir="rtl">اختر تنبيها لتقرأ ما رصد وما يفحص أولا، ثم تسلمه أو صعده أو أغلقه.</span><span data-l="en" lang="en" dir="ltr">Choose one to read what was seen and what to check first, then take it, escalate it or close it.</span></p></div>
       <div class="sq-step" data-at="#handover" hidden><h2><span data-l="ar" lang="ar" dir="rtl">تسليم النوبة</span><span data-l="en" lang="en" dir="ltr">Hand over the shift</span></h2><p><span data-l="ar" lang="ar" dir="rtl">اضغط هنا في آخر النوبة فتجتمع التنبيهات الباقية وملاحظاتك في نص تنسخه للزميل التالي.</span><span data-l="en" lang="en" dir="ltr">Press here at the end of the shift, and the alerts that are left and your notes become a text to copy.</span></p></div>
-      <div class="sq-step" data-at="#tab-week" hidden><h2><span data-l="ar" lang="ar" dir="rtl">الأسبوع</span><span data-l="en" lang="en" dir="ltr">This week</span></h2><p><span data-l="ar" lang="ar" dir="rtl">التنبيهات بحسب اليوم والنوع، والقواعد التي تحتاج إلى ضبط لكثرة إنذاراتها الكاذبة.</span><span data-l="en" lang="en" dir="ltr">The alerts by day and by kind, and the rules that need tuning because most of what they report is false.</span></p></div>
+      <div class="sq-step" data-at="#tab-week" hidden><h2><span data-l="ar" lang="ar" dir="rtl">الأسبوع</span><span data-l="en" lang="en" dir="ltr">This week</span></h2><p><span data-l="ar" lang="ar" dir="rtl">التنبيهات بحسب اليوم والنوع، والقواعد التي تحتاج إلى ضبط لكثرة تنبيهاتها الكاذبة.</span><span data-l="en" lang="en" dir="ltr">The alerts by day and by kind, and the rules that need tuning because most of what they report is false.</span></p></div>
       <div class="sq-step" data-at="#tab-vulnerabilities" hidden><h2><span data-l="ar" lang="ar" dir="rtl">الثغرات</span><span data-l="en" lang="en" dir="ltr">Vulnerabilities</span></h2><p><span data-l="ar" lang="ar" dir="rtl">الثغرات التي ينبغي أن تعرفها النوبة، والخطوة التالية في كل منها.</span><span data-l="en" lang="en" dir="ltr">The open ones the shift should know about, with the next step for each.</span></p></div>
     </div>
     <div class="sq-go">

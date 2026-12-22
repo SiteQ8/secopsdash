@@ -119,7 +119,7 @@ $('note-close').addEventListener('click', () => $('note').close());
   $('w-kinds').innerHTML = w.kinds.map((k) => `<li><div><span>${esc(k.name)}</span><b>${k.count}</b></div><progress max="${w.kinds[0].count}" value="${k.count}" aria-label="${esc(k.name)}"></progress></li>`).join('');
   $('w-times').innerHTML = [['To notice an attack', w.detect], ['To stop it once noticed', w.respond]].map(([t, x]) => `<div><dt>${t}</dt><dd>${x.now} minutes</dd><dd>${x.before} minutes the week before</dd></div>`).join('');
   $('w-rules').innerHTML = [...w.rules].sort((a, b) => b.wrong / b.fired - a.wrong / a.fired).map((r) => `<tr><th scope="row">${esc(r.name)}</th><td>${r.fired}</td><td>${Math.round((r.wrong / r.fired) * 100)}%</td></tr>`).join('');
-  $('v-rows').innerHTML = [...SHIFT.vulnerabilities].sort((a, b) => b.score - a.score).map((v) => `<tr><th scope="row">${esc(v.name)}<small>${esc(v.cve)}</small></th><td>${v.score.toFixed(1)}</td><td>${v.systems}</td><td class="nb">${v.days} ${v.days === 1 ? 'day' : 'days'}</td><td class="nb">${esc(v.state)}</td><td>${esc(v.next)}</td></tr>`).join('');
+  $('v-rows').innerHTML = [...SHIFT.vulnerabilities].sort((a, b) => b.score - a.score).map((v) => `<tr><th scope="row">${esc(v.name)}<small>${esc(v.cve)}</small></th><td data-h="Score">${v.score.toFixed(1)}</td><td data-h="Systems">${v.systems}</td><td data-h="Open for" class="nb">${v.days} ${v.days === 1 ? 'day' : 'days'}</td><td data-h="State" class="nb">${esc(v.state)}</td><td data-h="Next step" class="wide">${esc(v.next)}</td></tr>`).join('');
 })();
 
 // ---------- the frame ----------

@@ -47,10 +47,10 @@ With alerts from your own closed cases it makes a triage exercise for new analys
 
 SecOpsDash is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait who leads security architecture at one of the largest financial institutions in the country and chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.
 
-Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). When a new way of attacking shows up in the Gulf, an alert about it is added to the shift here, and then it moves into the triage exercises of the book. It adds:
+Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). The triage exercises of the book come from the alerts of this shift, which gains one whenever a new way of attacking shows up in the Gulf. It adds:
 
 - 13 techniques from MITRE ATT&CK, each in an alert as it reaches the analyst (chapter 2, Threat Actors and Landmark Incidents)
-- Alerts to practise triage on, each with what to check first (chapter 19, Security Operations, Threat Intelligence and Incident Response)
+- Alerts to practice triage on, each with what to check first (chapter 19, Security Operations, Threat Intelligence and Incident Response)
 - Two alerts about one computer that become one incident when they are read together (chapter 19, Security Operations, Threat Intelligence and Incident Response)
 
 The [About page](https://siteq8.github.io/secopsdash/about/) shows where each of these lands in the book.
@@ -69,10 +69,10 @@ The [About page](https://siteq8.github.io/secopsdash/about/) shows where each of
 
 تستخدم معلومات الأداة في تحديث كتابه [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/).
 
-حين يظهر في المنطقة أسلوب هجوم جديد يضاف تنبيه عنه إلى النوبة هنا، ثم ينقل إلى تمارين الفرز في الكتاب.
+تمارين الفرز في الكتاب من تنبيهات هذه النوبة، ويزيد فيها تنبيه كلما ظهر في الخليج العربي أسلوب هجوم جديد.
 
 - 13 تقنية من MITRE ATT&CK، كل واحدة منها في تنبيه كما يصل إلى المحلل (الفصل 2، التهديدات والمهاجمون)
-- تنبيهات يتدرب عليها القارئ على الفرز، ومع كل تنبيه ما يفحص أولا (الفصل 14، مراقبة الأمن والعمليات الأمنية)
+- تنبيهات للتدرب على الفرز، ومع كل تنبيه ما يفحص أولا (الفصل 14، مراقبة الأمن والعمليات الأمنية)
 - تنبيهان على جهاز واحد يصيران حادثة واحدة إذا قرئا معا (الفصل 15، الاستجابة للحوادث والتحقيق الرقمي)
 
 في [صفحة عن الأداة](https://siteq8.github.io/secopsdash/about/ar/) موضع كل إضافة من فصول الكتاب.
