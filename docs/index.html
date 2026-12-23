@@ -15,14 +15,14 @@
 <link rel="icon" type="image/svg+xml" href="about/mark.svg">
 <link rel="stylesheet" href="style.css">
 <script>try { document.documentElement.dataset.theme = localStorage.getItem('secopsdash-theme') || 'dark'; } catch { document.documentElement.dataset.theme = 'dark'; }</script>
-<meta property="og:image" content="https://siteq8.github.io/secopsdash/about/share.jpg">
+<meta property="og:image" content="https://siteq8.github.io/secopsdash/about/share-en.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="about/guide.css">
 </head>
 <body>
 <header class="top">
   <div class="wrap">
-    <span class="brand"><img src="about/mark.svg" width="40" height="40" alt="">SecOpsDash</span>
+    <span class="brand"><img src="about/mark.svg" width="36" height="36" alt="">SecOpsDash</span>
     <nav class="tabs" aria-label="Parts of the page">
       <button type="button" id="tab-queue" data-view="queue" aria-current="page">Queue</button>
       <button type="button" id="tab-week" data-view="week">This week</button>
@@ -30,7 +30,7 @@
     </nav>
     <div class="links">
       <button type="button" id="theme"></button>
-      <a class="sq-l" href="about/"><span data-l="ar" lang="ar">عن الأداة</span><span data-l="en" lang="en">About</span></a> <button type="button" class="sq-l" data-tour><span data-l="ar" lang="ar">جولة</span><span data-l="en" lang="en">Tour</span></button>
+      <a class="sq-l" href="about/"><span data-l="ar" lang="ar">كيف تعمل</span><span data-l="en" lang="en">How it works</span></a> <button type="button" class="sq-l" data-tour><span data-l="ar" lang="ar">جولة</span><span data-l="en" lang="en">Tour</span></button>
       <a href="https://github.com/SiteQ8/secopsdash">GitHub</a>
     </div>
   </div>
@@ -47,11 +47,10 @@
     <div class="head">
       <div>
         <h1>Alert queue</h1>
-        <p class="say">The alerts of one SOC shift. Those that wait come first, the most severe on top. Choose one to see what to check, then take it, escalate it or close it.</p>
+        <dl class="figures" id="figures"></dl>
       </div>
       <button type="button" class="btn" id="handover">Write the handover</button>
     </div>
-    <dl class="figures" id="figures"></dl>
     <form class="find" id="find" role="search">
       <label class="quiet" for="q">Search the alerts</label>
       <input type="search" id="q" placeholder="Search by title, system or source">
